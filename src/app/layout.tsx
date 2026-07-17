@@ -15,8 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "阿杰 · 阅读档案",
-  description: "495+ 本书的阅读笔记与思考，涵盖商业、哲学、心理学、经济学等领域",
+  metadataBase: new URL("https://reading-portfolio-two.vercel.app"),
+  title: "阿杰的阅读档案 · Reading Portfolio",
+  description:
+    "从飞书知识库持续同步的个人阅读档案，收录商业、哲学、心理学、经济学与科技等领域的读书笔记和思考。",
 };
 
 export default function RootLayout({
