@@ -34,7 +34,7 @@ flowchart LR
 ## 本地运行
 
 ~~~bash
-npm install
+npm ci
 npm run dev
 ~~~
 
@@ -44,6 +44,7 @@ npm run dev
 
 | 命令 | 用途 |
 | --- | --- |
+| `npm ci` | 按锁文件安装可复现的依赖 |
 | `npm run dev` | 启动本地开发环境 |
 | `npm run sync` | 从飞书增量同步新增笔记 |
 | `npm run lint` | 检查代码质量 |
