@@ -56,4 +56,3 @@ README 按以下顺序组织：
 - GitHub About 不再为空，在线地址可访问，Topics 可检索。
 - 不再出现互相冲突的固定笔记数量。
 - `npm run lint` 与 `npm run build` 通过。
-- 变更保持在独立分支，不推送远程。
